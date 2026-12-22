@@ -6,8 +6,7 @@ It includes detailed building models, 2D drawings, realistic renders, and a walk
 ---
 
 ## 📂 Project Files
-- [📐 AutoCAD File (.dwg)](https://drive.google.com/file/d/1Ktdh15Akm9zaNg15SuCuh12wQp8nuW4J/view?usp=sharing)  
-- [🏗️ Revit File (.rvt)](https://drive.google.com/file/d/1q9IjN_XahPvTJ_e-oS1UzHdjVWOzX74C/view?usp=sharing)  
+- [🏗️ Revit File (.rvt)](https://drive.google.com/file/d/1Ktdh15Akm9zaNg15SuCuh12wQp8nuW4J/view?usp=sharing)  
 - [🎨 Lumion File (.ls)](https://drive.google.com/file/d/1q9IjN_XahPvTJ_e-oS1UzHdjVWOzX74C/view?usp=sharing)  
 - [🎥 Project Video](https://drive.google.com/file/d/1xeCqUFD6sTCL8HMH4_EUXk5KV31eOjv-/view?usp=sharing)  
 
