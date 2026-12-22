@@ -35,5 +35,5 @@ Here are some rendered views from the project:
 ---
 
 ## 👤 Author
-**SAKIB MUSHTAQ**  
+**TUMARADA SARAVAN SIDDHARTHA**  
 Civil Engineering Student | Architectural Visualization Enthusiast  
